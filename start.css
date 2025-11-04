@@ -1,0 +1,617 @@
+nav{
+    padding: 15px 15px 15px 15px;
+    display: flex;
+    justify-content: space-between;  
+    
+    
+}
+.left{
+    gap: 5px;
+    padding: 4px 10px; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.corner{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 12px;
+    position: relative;
+}
+.me{
+    display: flex;
+    align-items: center;
+}
+.logo{
+      background-color: black;
+    color: white;
+    padding: 5px 10px;
+    font-size: 10px;
+    position: absolute;
+    margin-left:60px;
+    display: none;
+    top: 27px;
+    cursor: pointer;
+}
+.me:hover .logo{
+    display: block;
+    cursor: pointer;
+}
+.bum{
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.why:hover{
+    cursor: pointer;
+}
+
+.corner-details{
+       width: 450px;
+    height: 400px;
+    background-color: white;
+    border-radius: 8px;
+    position: absolute;
+    top: 50px;
+left: 90px;
+    display: none;
+    padding: 20px;
+    border: 3px solid whitesmoke;
+    
+}
+.second{
+      display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 8px 12px;
+    position: relative;
+    
+}
+.second:hover .corner-details{
+    display: block;
+}
+.contain:hover .coody{
+    display: block;
+}
+.want:hover .good{
+    display: block;
+}
+
+
+.img1{
+     width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: paleturquoise;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    
+}
+.text{
+    color: black;
+    padding-left: 10px;
+}
+.can{
+    display: flex;
+    align-items: center;
+}
+.img2{
+  width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: pink;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.text2{
+color: black;
+    padding-left: 10px;
+}
+.can2{
+ display: flex;
+    align-items: center;
+    padding: 20px 5px;
+}
+.img3{
+    width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: papayawhip;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.text3{
+   color: black;
+    padding-left: 10px; 
+}
+.can3{
+  display: flex;
+    align-items: center;
+    padding: 10px 5px;  
+}
+.img4{
+    width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: lavender;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.text4{
+  color: black;
+    padding-left: 10px;   
+}
+.can4{
+     display: flex;
+    align-items: center;
+    padding: 10px 5px;
+}
+.img5{
+    width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: lavender;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.text5{
+  color: black;
+    padding-left: 10px;   
+}
+.can5{
+     display: flex;
+    align-items: center;
+    padding: 10px 5px;
+}
+
+
+.img6{
+    width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: lavender;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.text6{
+  color: black;
+    padding-left: 10px;   
+}
+.can6{
+     display: flex;
+    align-items: center;
+    padding: 10px 5px;
+}
+.leve1{
+display: flex;
+align-items: center;
+border: none;
+padding-left: 10px;
+} 
+.level2{
+  display: flex;
+    align-items: center;
+    
+    padding: 4px 5px;
+    position: relative;   
+} 
+.contain{
+border-radius: 50px;
+width: 140px;
+height: 40px;
+display: flex;
+align-items: center;
+border: none;
+padding-left: 30px;
+
+}
+.level2:hover .coody{
+ display: block;}
+
+ .ayo:hover .oluwa{
+    display: block;
+ }
+ .coody{
+       width: 450px;
+    height: 400px;
+    background-color: white;
+    border-radius: 8px;
+    position: absolute;
+    top: 50px;
+right: -10px;
+    display: none;
+    border-radius: 20px;
+    padding: 20px;
+    border: 3px solid whitesmoke; 
+ }
+ .yes1{
+    display: flex;
+    align-items: center;
+    padding: 10px 5px;
+ }
+ .image1{
+     width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: pink;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+ .no1{
+    color: black;
+    padding-left: 10px;  
+ }
+ .yes2{
+    display: flex;
+    align-items: center;
+    padding: 10px 5px;
+ }
+ .image2{
+     width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: powderblue;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+ .no2{
+    color: black;
+    padding-left: 10px;  
+ }
+ .yes3{
+    display: flex;
+    align-items: center;
+    padding: 10px 5px;
+ }
+ .image3{
+     width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: peru;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+ .no3{
+    color: black;
+    padding-left: 10px;  
+ }
+ .yes4{
+    display: flex;
+    align-items: center;
+    padding: 10px 5px;
+ }
+ .image4{
+     width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: palevioletred;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+ .no4{
+    color: black;
+    padding-left: 10px;  
+ }
+ .yes5{
+    display: flex;
+    align-items: center;
+    padding: 10px 5px;
+ }
+ .image5{
+     width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: blueviolet;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+ .no5{
+    color: black;
+    padding-left: 10px;  
+ }
+  .yes5{
+    display: flex;
+    align-items: center;
+    padding: 10px 5px;
+ }
+ .image5{
+     width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: blueviolet;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+ .no5{
+    color: black;
+    padding-left: 10px;  
+ }
+ .yes5{
+    display: flex;
+    align-items: center;
+    padding: 10px 5px;
+ }
+ .image5{
+     width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: blueviolet;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+ .no5{
+    color: black;
+    padding-left: 10px;  
+ }
+.yes6{
+    display: flex;
+    align-items: center;
+    padding: 10px 5px;
+ }
+ .image6{
+     width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: hotpink;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+ .no6{
+    color: black;
+    padding-left: 10px;  
+ }
+ .goes{
+  display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 5px;
+    position: relative; 
+ }
+ .want{
+ border-radius: 50px;
+width: 140px;
+height: 40px;
+display: flex;
+align-items: center;
+border: none;
+
+ }
+ .good{
+     width: 450px;
+    height: 250px;
+    background-color: white;
+    border-radius: 8px;
+    position: absolute;
+    top: 50px;
+left: -50px;
+    display: none;
+    border-radius: 20px;
+    padding: 20px;
+    border: 3px solid whitesmoke;  
+ }
+ .good1{
+     display: flex;
+    align-items: center;
+    padding: 10px 5px;
+ }
+ .wow1{
+      width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: thistle;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+ }
+ .goat1{
+     color: black;
+    padding-left: 10px;
+ }
+  .good2{
+     display: flex;
+    align-items: center;
+    padding: 10px 5px;
+ }
+ .wow2{
+      width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: gold;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+ }
+ .goat2{
+     color: black;
+    padding-left: 10px;
+ }
+  .good3{
+     display: flex;
+    align-items: center;
+    padding: 10px 5px;
+ }
+ .wow3{
+      width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: green;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+ }
+ .goat3{
+     color: black;
+    padding-left: 10px;
+ }
+   .good4{
+     display: flex;
+    align-items: center;
+    padding: 10px 5px;
+ }
+ .wow4{
+      width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: ghostwhite;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+ }
+ .goat4{
+     color: black;
+    padding-left: 10px;
+ }
+ .eni{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 10px;
+    position: relative; 
+ }
+ .ayo{
+  border-radius: 50px;
+width: 140px;
+height: 40px;
+display: flex;
+align-items: center;
+border: none;  
+ }
+ .oluwa{
+     width: 450px;
+    height: 150px;
+    background-color: white;
+    border-radius: 8px;
+    position: absolute;
+    top: 50px;
+left: -50px;
+    display: none;
+    border-radius: 20px;
+    padding: 20px;
+    border: 3px solid whitesmoke;   
+ }
+   .oluwa1{
+     display: flex;
+    align-items: center;
+    padding: 10px 5px;
+ }
+ .oluwa2{
+      width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: royalblue;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+ }
+ .oluwa4{
+     display: flex;
+    align-items: center;
+    padding: 10px 5px;
+ }
+ .oluwa5{
+      width: 45px;
+    height: 45px;
+    border-radius: 45px;
+    background-color: rgb(20, 20, 133);
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+ }
+ .oluwa6{
+     color: black;
+        padding-left: 10px;}
+        .dev{
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .but{
+            width: 130px;
+            height: 40px;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            padding-bottom: 3px;
+            justify-content: center;
+            background-color: white;
+            border: 2px solid green;
+        }
+        .but1{
+            align-items: center;
+            color: green;
+        }
+          .but2{
+            width: 130px;
+            height: 40px;
+            border-radius: 5px;
+            display: flex;
+            align-items: center;
+            padding-bottom: 3px;
+            justify-content: center;
+            background-color: green;
+            border: 2px solid green;
+        }
+        .but3{
+            align-items: center;
+            color: white;
+        }
+        .but1:hover, .but3, .third, .can2, .level2, .level, .want, .ayo{
+            cursor: pointer;
+            
+        }
+        .arrow{
+            transition: 0.4s;
+        }
+        .arrow:hover{
+            transform: rotate(180deg);
+        }
+        
+        
+        
+
+    
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,238 @@
+body{
+    background-color:rgb(122, 122, 211);
+    z-index: 100;
+}
+nav{
+    justify-content: space-between;
+    display: flex;
+    padding: 20px;
+    background-color: blue;
+    position: sticky;
+    top: 0;
+}
+.img{
+    padding-right: 30px;
+}
+.head{
+display: flex;
+align-items: center;
+
+
+}
+.img1{
+    padding-right: 30px;
+}
+.text{
+    padding-right: 30px;
+}
+.right{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    color: white;
+}
+.images{
+display: flex;
+align-items: center;
+
+}
+.text2{
+border-radius: 20px;
+background-color: white;
+border: 10px solid white;
+color: black;
+}
+
+.no{
+    color: white;
+}
+.yes{
+ color: white;
+}
+.front{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    
+}
+.sideone{
+    justify-content: space-between;
+}
+.heading{
+    color: white;
+    padding-left: 20px;
+    font-size: 50px;
+
+}
+.spam{
+    color: white;
+    padding-left: 20px;
+}
+.phone1{
+    padding-right: 180px;
+    margin-bottom: -190px;
+    width: 200px;
+    height: 400px;
+    position: relative;
+    display: flex;
+
+}
+.phone{
+    padding-right: 180px ;
+    margin-bottom: -130px;
+    
+}
+.you{
+    position: absolute;
+    
+    
+}
+.fine{
+    border-radius: 8px;
+ border: 5px solid white;
+ padding: 10px;
+ margin-top: -230px;
+ margin-left: 80px;
+ width: 240px;
+ height: 50px;
+ background-color: white;
+
+}
+.fine1{
+     border-radius: 8px;
+ border: 5px solid white;
+ padding: 10px;
+ margin-top: 80px;
+ margin-left: -80px;
+ width: 240px;
+ height: 50px;
+ background-color: white;    
+ 
+}
+.fine2{
+ border-radius: 8px;
+ border: 5px solid white;
+ padding: 10px;
+ margin-top: 50px;
+ margin-left: 120px;
+ width: 240px;
+ height: 70px;
+ background-color: white;  
+}
+.fine3{
+    display: flex;
+    gap: 10px;
+}
+.go{
+    font-size: 20px;
+    font-weight: bold;
+}
+.last{
+    width: 500px;
+    height: 50px;
+    background-color: white;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: -70px;
+     position: fixed;
+    position: absolute;
+    margin-left: 700px;
+    margin-top: 140px;
+    background-color: white;
+    
+    
+}
+.good{
+ justify-content: space-between;
+ padding: 60px;
+ display: flex;
+ align-items: center;
+ 
+}
+.goody{
+ margin-top: 200px;
+
+ 
+}
+.wow{
+    font-size: 40px;
+}
+.meme{
+    border-radius: 20px;
+background-color: blue;
+border: 10px solid blue;
+color: white;
+padding: 0 0 0 30px;
+margin-top: 30px;
+   display: flex;
+align-items: center;
+width: 140px;
+height: 20px;
+}
+.cred{
+    width: 500px;
+    height: 500px;
+    border-radius: 10px;
+    margin-top: 500px;
+}
+.saving{
+ justify-content: space-between;
+ padding: 60px;
+ display: flex;
+ align-items: center;
+}
+.saved{
+    margin-bottom: 300px;
+}
+.yeye{
+ width: 500px;
+    height: 500px;
+    border-radius: 10px;
+    margin-top: 60px;
+}
+.okay{
+    font-size: 40px;
+}
+.emma{
+   border-radius: 20px;
+background-color: blue;
+border: 10px solid blue;
+color: white;
+padding: 0 0 0 30px;
+margin-top: 300px;
+display: flex;
+align-items: center;
+width: 140px;
+height: 20px;
+
+}
+.cards{
+justify-content: space-between;
+ padding: 60px;
+ display: flex;
+ align-items: center;
+}
+.card{
+ margin-bottom: 250px;
+}
+.us{
+  width: 500px;
+    height: 500px;
+    border-radius: 10px;
+    margin-top: 60px;  
+}
+.credit{
+justify-content: space-between;
+ padding: 60px;
+ display: flex;
+ align-items: center;
+}
+.credits{
+margin-bottom: 60px;
+}
+.lol{
+  width: 500px;
+    height: 300px;
+    border-radius: 10px;
+    margin-top: 60px;    
+}
